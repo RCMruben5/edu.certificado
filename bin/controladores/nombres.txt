@@ -1,0 +1,10 @@
+Ana González Pérez,Educación Primaria Infantil,Superior,2024/2026
+Bruno Martín Ortega,Instalaciones Eléctricas Básicas,Medio,2000/2002
+Carla López Fernández,Gestión Administrativa Empresarial,Medio,2004/2006
+Daniela Ruiz,Ingeniería Informática Aplicada,Superior,2008/2010
+Eduardo Martínez Solano,Mantenimiento Electromecánico Industrial,Medio,1998/2000
+Fernanda Pérez García,Atención Sociosanitaria Básica,Medio,2018/2020
+Gonzalo Torres,Sistemas Microinformáticos Redes,Medio,2001/2003
+Helena Vidal Romero,Psicología Social Aplicada,Superior,2009/2011
+Ismael Cruz Navarro,Ingeniería Industrial Mecánica,Superior,2005/2007
+Julia Sánchez,Derecho Civil Procesal,Superior,2000/2002
